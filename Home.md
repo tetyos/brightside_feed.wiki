@@ -1,4 +1,3 @@
-<br>
 Welcome to the brightside_feed wiki!
 
 ## What 
